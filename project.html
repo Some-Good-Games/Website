@@ -60,23 +60,38 @@
 
   <section class="projects">
     <h2 class="section-title">Gallery</h2>
-    <div class="project-list">
-      <div class="project" style="grid-template-columns: 1fr;">
-        <div class="project-thumb thumb-1" aria-hidden="true" style="aspect-ratio: 21 / 9;"></div>
-      </div>
-      <div class="project" style="grid-template-columns: 1fr;">
-        <div class="project-thumb thumb-2" aria-hidden="true" style="aspect-ratio: 21 / 9;"></div>
-      </div>
-      <div class="project" style="grid-template-columns: 1fr;">
-        <div class="project-thumb thumb-3" aria-hidden="true" style="aspect-ratio: 21 / 9;"></div>
-      </div>
+    <div class="gallery-grid">
+      <button class="gallery-item" type="button" aria-label="Open Drift Harbor image 1">
+        <img src="./Images/IMG_8028.png" alt="Drift Harbor image 1">
+      </button>
+      <button class="gallery-item" type="button" aria-label="Open Drift Harbor image 2">
+        <img src="./Images/IMG_8045.png" alt="Drift Harbor image 2">
+      </button>
+      <button class="gallery-item" type="button" aria-label="Open Drift Harbor image 3">
+        <img src="./Images/IMG_8046.png" alt="Drift Harbor image 3">
+      </button>
+      <button class="gallery-item" type="button" aria-label="Open Drift Harbor image 4">
+        <img src="./Images/IMG_8055.png" alt="Drift Harbor image 4">
+      </button>
+      <button class="gallery-item" type="button" aria-label="Open Drift Harbor image 5">
+        <img src="./Images/IMG_8083.png" alt="Drift Harbor image 5">
+      </button>
+      <button class="gallery-item" type="button" aria-label="Open Drift Harbor image 6">
+        <img src="./Images/IMG_8089.png" alt="Drift Harbor image 6">
+      </button>
+      <button class="gallery-item" type="button" aria-label="Open Drift Harbor image 7">
+        <img src="./Images/IMG_8091.png" alt="Drift Harbor image 7">
+      </button>
     </div>
-    <p>
     <a href="index.html#projects" class="btn">← Back to projects</a>
-    <p>
   </section>
 
 </main>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close image">×</button>
+  <img class="lightbox-image" id="lightbox-image" alt="">
+</div>
 
 <footer class="site-footer">
   <span class="logo-word small">SomeGoodGames</span>

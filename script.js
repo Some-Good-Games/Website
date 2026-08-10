@@ -77,3 +77,52 @@ themeToggle.addEventListener('click', () => {
 
   setThemePressedState();
 });
+
+// Gallery overlay
+const lightbox = document.getElementById('lightbox');
+const lightboxImage = document.getElementById('lightbox-image');
+const lightboxClose = document.getElementById('lightbox-close');
+
+function closeLightbox() {
+  if (!lightbox || !lightboxImage) return;
+  lightbox.classList.remove('open');
+  lightbox.setAttribute('aria-hidden', 'true');
+  lightboxImage.removeAttribute('src');
+  lightboxImage.alt = '';
+}
+
+function openLightbox(image) {
+  if (!lightbox || !lightboxImage || !image) return;
+  lightboxImage.src = image.src;
+  lightboxImage.alt = image.alt;
+  lightbox.classList.add('open');
+  lightbox.setAttribute('aria-hidden', 'false');
+}
+
+document.querySelectorAll('.gallery-item').forEach((item) => {
+  item.addEventListener('click', () => {
+    const image = item.querySelector('img');
+    if (!image) return;
+
+    if (lightbox?.classList.contains('open') && lightboxImage?.src === image.src) {
+      closeLightbox();
+      return;
+    }
+
+    openLightbox(image);
+  });
+});
+
+lightboxClose?.addEventListener('click', closeLightbox);
+
+lightbox?.addEventListener('click', (event) => {
+  if (event.target === lightbox || event.target === lightboxImage) {
+    closeLightbox();
+  }
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    closeLightbox();
+  }
+});
