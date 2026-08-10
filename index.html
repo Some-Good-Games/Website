@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SomeGoodGames — Game Studio</title>
+<meta name="description" content="SomeGoodGames is an independent game studio crafting bold, memorable games.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  (function () {
+    try {
+      if (localStorage.getItem('theme') === 'light') {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a href="#top" class="logo">
+    <img class="logo-mark" src="./FrogHeadLogo.png" alt="SomeGoodGames logo" width="64" height="64">
+    <span class="logo-word">SomeGoodGames</span>
+  </a>
+
+  <div class="header-right">
+    <nav class="site-nav" id="site-nav">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light and dark mode" aria-pressed="false">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M12 2.5v3M12 18.5v3M21.5 12h-3M5.5 12h-3M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1M18.4 18.4l-2.1-2.1M7.7 7.7 5.6 5.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      </svg>
+    </button>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero-marquee-wrap">
+
+    <img class="hero-bg" src="./SPACE.png" alt="" aria-hidden="true">
+
+    <section class="hero">
+
+      <h1>We build <span class="accent">SomeGoodGames.</span></h1>
+      <p class="hero-sub">Small team, sharp focus. We design and ship games that people actually want to play twice.</p>
+      <a href="#projects" class="btn">What we are working on ↓</a>
+    </section>
+
+    <section class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee-track">
+        <div class="marquee-group">
+          <span>PLEASE</span><span>·</span><span>GIVE</span><span>·</span><span>MONEYYY</span><span>·</span>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <section id="about" class="about">
+    <h2 class="section-title">About</h2>
+    <div class="about-grid">
+      <p class="about-lead">
+        SomeGoodGames is a small independent studio making games with a lot of care and not much noise.
+        We handle design, art, code and sound in-house, keeping every project tight, playable, and honest.
+      </p>
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-num">0</span>
+          <span class="stat-label">Games shipped</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">2026</span>
+          <span class="stat-label">Founded</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">2</span>
+          <span class="stat-label">Team members</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-list">
+
+      <a class="project" href="project.html">
+        <div class="project-thumb thumb-1" aria-hidden="true"></div>
+        <div class="project-info">
+          <h3>Drift Harbor</h3>
+          <p class="project-tag">Co-op Adventure · PC / Console</p>
+          <p class="project-desc">A quiet, colorful world about rebuilding a fishing town, two players at a time.</p>
+          <span class="project-link">View project ↗</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-grid">
+      <p class="contact-lead">
+        Got a pitch, a partnership idea, or just want to say hi?<br>
+        We read everything that lands in our inbox.
+      </p>
+
+      <div class="contact-links">
+        <a class="contact-link" href="https://www.instagram.com/somegood.games/?hl=en" target="_blank" rel="noopener">
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/>
+              <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/>
+              <circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/>
+            </svg>
+          </span>
+          <span>Instagram</span>
+        </a>
+        <a class="contact-link" href="#" target="_blank" rel="noopener">
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C6.48 2 2 6.58 2 12.2c0 4.5 2.87 8.32 6.84 9.67.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.34 1.12 2.91.85.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.9-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.2 10.2 0 0 0 22 12.2C22 6.58 17.52 2 12 2Z" fill="currentColor"/>
+            </svg>
+          </span>
+          <span>GitHub</span>
+        </a>
+        <a class="contact-link" href="#" target="_blank" rel="noopener">
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.6"/>
+              <rect x="6.8" y="10" width="2.4" height="7.2" fill="currentColor"/>
+              <circle cx="8" cy="6.9" r="1.4" fill="currentColor"/>
+              <path d="M11.6 17.2V10h2.3v1c.5-.7 1.3-1.2 2.4-1.2 1.8 0 3 1.2 3 3.5v3.9h-2.4v-3.5c0-1-.4-1.7-1.4-1.7-.8 0-1.3.6-1.5 1.1-.1.2-.1.5-.1.8v3.3h-2.3Z" fill="currentColor"/>
+            </svg>
+          </span>
+          <span>LinkedIn</span>
+        </a>
+        <a class="contact-link" href="mailto:contact@somegoodgames.com">
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M3.5 6.5 12 13l8.5-6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span>contact@somegoodgames.com</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span class="logo-word small">SomeGoodGames</span>
+  <span>contact@somegoodgames.com</span>
+  <span id="year"></span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drift Harbor — SomeGoodGames</title>
+<meta name="description" content="Drift Harbor, a co-op adventure by SomeGoodGames.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  (function () {
+    try {
+      if (localStorage.getItem('theme') === 'light') {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="logo">
+    <img class="logo-mark" src="./FrogHeadLogo.png" alt="SomeGoodGames logo" width="64" height="64">
+    <span class="logo-word">SomeGoodGames</span>
+  </a>
+
+  <div class="header-right">
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html#about">About</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light and dark mode" aria-pressed="false">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M12 2.5v3M12 18.5v3M21.5 12h-3M5.5 12h-3M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1M18.4 18.4l-2.1-2.1M7.7 7.7 5.6 5.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      </svg>
+    </button>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <p class="eyebrow">( Co-op Adventure · PC / Console )</p>
+    <h1>Drift <span class="accent">Harbor.</span></h1>
+    <p class="hero-sub">A quiet, colorful world about rebuilding a fishing town, two players at a time. This page is a placeholder — full project details coming soon.</p>
+  </section>
+
+  <section class="projects">
+    <h2 class="section-title">Gallery</h2>
+    <div class="project-list">
+      <div class="project" style="grid-template-columns: 1fr;">
+        <div class="project-thumb thumb-1" aria-hidden="true" style="aspect-ratio: 21 / 9;"></div>
+      </div>
+      <div class="project" style="grid-template-columns: 1fr;">
+        <div class="project-thumb thumb-2" aria-hidden="true" style="aspect-ratio: 21 / 9;"></div>
+      </div>
+      <div class="project" style="grid-template-columns: 1fr;">
+        <div class="project-thumb thumb-3" aria-hidden="true" style="aspect-ratio: 21 / 9;"></div>
+      </div>
+    </div>
+    <p>
+    <a href="index.html#projects" class="btn">← Back to projects</a>
+    <p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span class="logo-word small">SomeGoodGames</span>
+  <span>hello@somegoodgames.com</span>
+  <span id="year"></span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
