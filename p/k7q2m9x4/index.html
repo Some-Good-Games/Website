@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Keep this page out of search engines and don't leak its URL to sites it links to -->
+<!-- Keep this page out of search engines -->
 <meta name="robots" content="noindex, nofollow, noarchive">
-<meta name="referrer" content="no-referrer">
+<!-- Send only "somegoodgames.com" to other sites, never this page's path. YouTube embeds need this (no-referrer breaks them with Error 153) -->
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>After Your Time · Partner page · Some Good Games</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -58,7 +59,8 @@
   .meta { color: var(--grey); font-size: 14px; margin-top: 12px; }
   .contact p { margin: 0 0 8px; }
   .contact .name { font-size: 20px; font-weight: 700; }
-  .contact .mail { color: var(--grey); font-size: 15px; }
+  .contact .mail { color: var(--grey); font-size: 15px; text-decoration: none; }
+  .contact a.mail:hover { color: var(--cream); text-decoration: underline; }
   footer { margin-top: 48px; color: var(--grey); font-size: 14px; }
 </style>
 </head>
@@ -66,7 +68,6 @@
 <div class="wrap">
 
   <header>
-    <!-- Logo: put white-text.png in this folder, or change the path -->
     <img src="white-text.png" alt="Some Good Games">
     <span class="label">Partner page</span>
   </header>
@@ -79,9 +80,7 @@
     <div class="label">Gameplay</div>
     <h2>See it in motion</h2>
     <div class="video">
-      <!-- Paste the unlisted video ID below and delete the placeholder text.
-           youtube-nocookie.com avoids tracking cookies until the viewer presses play. -->
-      <iframe src="https://www.youtube-nocookie.com/embed/cmL6Ww7iuVc" title="After Your Time gameplay" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+      <iframe src="https://www.youtube-nocookie.com/embed/cmL6Ww7iuVc" title="After Your Time gameplay" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
     </div>
     <p class="meta">Playable build available on request. See contact below.</p>
   </section>
@@ -110,10 +109,9 @@
     <div class="label">Downloads</div>
     <h2>Material</h2>
     <div class="buttons">
-      <!-- Put the newest deck PDF in this folder with this exact name, then overwrite it for each new version -->
+      <!-- The PDF must be in this folder with this exact name. Overwrite it for each new version -->
       <a class="btn" href="AfterYourTime_SomeGoodGames_Deck.pdf">Pitch deck (PDF)</a>
-      <!-- Presskit: a zip in this folder, or a link to a press page -->
-      <!--a class="btn ghost" href="#">[Presskit]</a-->
+      <!--a class="btn ghost" href="#">Presskit</a-->
     </div>
     <!--p class="meta">Deck updated December 2026.</p-->
   </section>
@@ -121,8 +119,8 @@
   <section class="contact">
     <div class="label">Contact</div>
     <h2>We are happy to set up a play session</h2>
-    <p><span class="name">Nick Lee Jerlung</span> <span class="mail">· nl@somegoodgames.com</span></p>
-    <p><span class="name">Valdemar Heller Wessing</span> <span class="mail">· valdemar@somegoodgames.com</span></p>
+    <p><span class="name">Nick Lee Jerlung</span> <span class="mail">·</span> <a class="mail" href="mailto:nl@somegoodgames.com">nl@somegoodgames.com</a></p>
+    <p><span class="name">Valdemar Heller Wessing</span> <span class="mail">·</span> <a class="mail" href="mailto:valdemar@somegoodgames.com">valdemar@somegoodgames.com</a></p>
     <p class="meta"><a href="https://somegoodgames.com">somegoodgames.com</a> · Bluesky <a href="https://bsky.app/profile/somegood.bsky.social">@somegood.bsky.social</a></p>
   </section>
 
