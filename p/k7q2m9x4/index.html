@@ -1,3 +1,137 @@
-<meta name="robots" content="noindex">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Keep this page out of search engines and don't leak its URL to sites it links to -->
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>After Your Time · Partner page · Some Good Games</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=DM+Sans:wght@400;700&family=Space+Mono&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #14192B;
+    --navy-2: #1A2340;
+    --cream: #F1ECE2;
+    --grey: #B7C0D4;
+    --amber: #E0A43A;
+    --line: #2A3150;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--navy);
+    color: var(--cream);
+    font: 17px/1.6 "DM Sans", system-ui, sans-serif;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 48px 24px 80px; }
+  header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 72px; }
+  header img { height: 32px; }
+  .label {
+    font: 12px/1.4 "Space Mono", monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--grey);
+  }
+  h1, h2 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 700; line-height: 1.1; margin: 0; }
+  h1 { font-size: clamp(48px, 9vw, 84px); margin: 12px 0 20px; }
+  h2 { font-size: 34px; margin: 8px 0 20px; }
+  .pitch { font-size: 21px; max-width: 640px; color: var(--cream); }
+  section { padding: 48px 0; border-top: 1px solid var(--line); }
+  a { color: var(--amber); }
+  .video {
+    position: relative; aspect-ratio: 16 / 9; background: var(--navy-2);
+    border-radius: 6px; overflow: hidden; display: grid; place-items: center; color: var(--grey);
+  }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px; margin: 0; }
+  .facts dt { font: 12px "Space Mono", monospace; text-transform: uppercase; letter-spacing: 0.12em; color: var(--grey); }
+  .facts dd { margin: 4px 0 0; font-weight: 700; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-block; padding: 12px 20px; border-radius: 4px; text-decoration: none; font-weight: 700;
+    background: var(--amber); color: var(--navy);
+  }
+  .btn.ghost { background: transparent; color: var(--cream); border: 1px solid var(--grey); }
+  .meta { color: var(--grey); font-size: 14px; margin-top: 12px; }
+  .contact p { margin: 0 0 8px; }
+  .contact .name { font-size: 20px; font-weight: 700; }
+  .contact .mail { color: var(--grey); font-size: 15px; }
+  footer { margin-top: 48px; color: var(--grey); font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
 
-hello
+  <header>
+    <!-- Logo: put white-text.png in this folder, or change the path -->
+    <img src="white-text.png" alt="Some Good Games">
+    <span class="label">Partner page</span>
+  </header>
+
+  <div class="label">A game by Some Good Games</div>
+  <h1>After Your Time</h1>
+  <p class="pitch">A playable anthology of stories about the end of worlds, by new Danish writers, framed by a space exploration game.</p>
+
+  <section>
+    <div class="label">Gameplay</div>
+    <h2>See it in motion</h2>
+    <div class="video">
+      <!-- Paste the unlisted video ID below and delete the placeholder text.
+           youtube-nocookie.com avoids tracking cookies until the viewer presses play. -->
+      <!-- <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="After Your Time gameplay" allow="fullscreen; picture-in-picture" allowfullscreen></iframe> -->
+      <span>[Gameplay video coming soon]</span>
+    </div>
+    <p class="meta">Playable build available on request. See contact below.</p>
+  </section>
+
+  <section>
+    <div class="label">At a glance</div>
+    <h2>The short version</h2>
+    <dl class="facts">
+      <div><dt>Genre</dt><dd>Narrative space exploration</dd></div>
+      <div><dt>Platforms</dt><dd>Steam and consoles</dd></div>
+      <div><dt>Engine</dt><dd>Godot</dd></div>
+      <div><dt>Length</dt><dd>Roughly 5 to 7 hours</dd></div>
+      <div><dt>Price</dt><dd>Premium, €19.99 to 24.99 (target)</dd></div>
+      <div><dt>Release window</dt><dd>Late 2029 (est.)</dd></div>
+      <div><dt>Status</dt><dd>Playable prototype</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <div class="label">What we are looking for</div>
+    <h2>Partners</h2>
+    <p>A publisher, co-financing and investment, and partners for porting and platforms. We are also open to cultural and literary collaborations.</p>
+  </section>
+
+  <section>
+    <div class="label">Downloads</div>
+    <h2>Material</h2>
+    <div class="buttons">
+      <!-- Put the newest deck PDF in this folder with this exact name, then overwrite it for each new version -->
+      <a class="btn" href="AfterYourTime_SomeGoodGames_Deck.pdf">Pitch deck (PDF)</a>
+      <!-- Presskit: a zip in this folder, or a link to a press page -->
+      <a class="btn ghost" href="#">[Presskit]</a>
+    </div>
+    <p class="meta">Deck updated [month year].</p>
+  </section>
+
+  <section class="contact">
+    <div class="label">Contact</div>
+    <h2>We are happy to set up a play session</h2>
+    <p><span class="name">Nick Lee Jerlung</span> <span class="mail">· [email]</span></p>
+    <p><span class="name">Valdemar [surname]</span> <span class="mail">· [email]</span></p>
+    <p class="meta"><a href="https://somegoodgames.com">somegoodgames.com</a> · Bluesky <a href="https://bsky.app/profile/somegood.bsky.social">@somegood.bsky.social</a></p>
+  </section>
+
+  <footer>
+    Some Good Games ApS · Copenhagen<br>
+    Confidential. Please do not share without permission.
+  </footer>
+
+</div>
+</body>
+</html>
